@@ -48,6 +48,7 @@ export default function App() {
           <h1 className="title">New Year Gift</h1>
           <h2>You have a surprise waiting</h2>
           <p>Enter your details to unwrap your 2027 wish ✨</p>
+          <p>Password is 2027 ✨</p>
           <input
             aria-label="Naam"
             placeholder="Enter your name"
